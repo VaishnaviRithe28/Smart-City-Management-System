@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+backend/.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/coverage/
+*.local
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Storage contents (keep folders, ignore files)
+storage/uploads/*
+storage/evidence/*
+storage/demos/*
+!storage/uploads/.gitkeep
+!storage/evidence/.gitkeep
+!storage/demos/.gitkeep
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
